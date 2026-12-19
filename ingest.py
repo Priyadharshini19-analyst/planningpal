@@ -52,7 +52,7 @@ def clean_decision(decision, status):
         return "refused"
     if any(k in d for k in ("GRANT", "CONDITION", "APPROV", "PERMISSION")):
         return "granted"
-    if not d.strip():
+    if d.strip() in ("", "N/A", "NA", "NONE", "PENDING"):   # "N/A" = no decision yet
         return "pending"
     return "other"
 
