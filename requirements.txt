@@ -2,4 +2,5 @@ google-genai>=1.0
 ollama>=0.4
 streamlit>=1.40
 pandas>=2.0
+mcp>=2.0
 pytest>=8.0
